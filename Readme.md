@@ -38,7 +38,7 @@
 
 <p align="left">
   <!-- Discord -->
-  <a href="https://discord.com/users/YOUR_DISCORD_ID_HERE" target="_blank">
+  <a href="1375528330752688149" target="_blank">
     <img align="center" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
   <!-- YouTube: @84xrs -->
