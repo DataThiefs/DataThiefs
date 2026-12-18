@@ -1,7 +1,4 @@
-<!-- Pinterest Video Banner -->
-<p align="center">
-  <video src="https://v1.pinimg.com/videos/iht/expMp4/87/c9/60/87c960e6252c484abc5abe8da1d36ae6_720w.mp4" width="100%" autoplay loop muted playsinline></video>
-</p>
+
 
 <!-- Quote -->
 <p align="center"><i>Gezmişşş xD."</i></p>
